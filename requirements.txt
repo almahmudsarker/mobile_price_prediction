@@ -21,11 +21,11 @@ httpx==0.28.1
 huggingface_hub==1.4.1
 idna==3.11
 Jinja2==3.1.6
-joblib==1.5.3
+joblib==1.4.2
 markdown-it-py==4.0.0
 MarkupSafe==3.0.3
 mdurl==0.1.2
-numpy==2.4.2
+numpy==1.26.4
 orjson==3.11.7
 packaging==26.0
 pandas==3.0.0
@@ -40,7 +40,7 @@ pytz==2025.2
 PyYAML==6.0.3
 rich==14.3.2
 safehttpx==0.1.7
-scikit-learn==1.8.0
+scikit-learn==1.6.1
 scipy==1.17.0
 semantic-version==2.10.0
 shellingham==1.5.4
